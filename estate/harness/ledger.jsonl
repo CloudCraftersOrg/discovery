@@ -242,3 +242,4 @@
 {"ts": "2026-12-01T14:31:14Z", "app": "reportes", "kind": "expected_deploy_fail", "repo": "condor-reportes", "sha": "c27646ffcfa8c99028f849ae669483d076675a40", "note": "round-robin index 236"}
 {"ts": "2026-12-02T12:52:49Z", "app": "tienda", "kind": "fix", "repo": "condor-tienda", "sha": "ad824daeaf4202d50c957d540e9840f098a2025e", "note": "round-robin index 237"}
 {"ts": "2026-12-03T17:02:05Z", "app": "pagos", "kind": "fix", "repo": "condor-pagos", "sha": "6804df6b7a87f041c65e2d8e1da2aff925efcb55", "note": "round-robin index 238"}
+{"ts": "2026-12-04T09:30:20Z", "app": "reportes", "kind": "fix", "repo": "condor-reportes", "sha": "4f91bc80a3babd812759ff189a492d0498c9fd12", "note": "round-robin index 239"}
