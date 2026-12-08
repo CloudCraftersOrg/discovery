@@ -253,3 +253,4 @@
 {"ts": "2026-12-07T02:16:56Z", "app": "pagos", "kind": "commit", "repo": "condor-pagos", "sha": "5b3832f8e0e2018ece9860c95429ff0975aab603", "note": "round-robin index 247"}
 {"ts": "2026-12-07T12:44:07Z", "app": "reportes", "kind": "commit", "repo": "condor-reportes", "sha": "b61447cf98fb90847838cb5b8b5409ef4050b6c3", "note": "round-robin index 248"}
 {"ts": "2026-12-08T03:59:23Z", "app": "tienda", "kind": "expected_deploy_fail", "repo": "condor-tienda", "sha": "cf8a572cc9bbdc872e9c9573be748efdba29bf2c", "note": "round-robin index 249"}
+{"ts": "2026-12-08T17:43:48Z", "app": "pagos", "kind": "expected_deploy_fail", "repo": "condor-pagos", "sha": "dc331d64a82f0e7c186ed97ccc8005585dbbde22", "note": "round-robin index 250"}
